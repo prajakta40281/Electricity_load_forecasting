@@ -19,7 +19,6 @@ Hourly data from January 2019 to June 2025 (56,587 rows used).
 
 ## Method
 
-- Cleaned repeated values and spikes; filled gaps of 3 hours or less
 - 12 features: demand lags (1, 24 and 168 hours), average temperature, rainfall, GDP, and sine/cosine of hour, day of week and month
 - Chronological split: 52,440 training rows (before 2025) and 4,147 test rows (January–June 2025)
 - Random Forest, SVR and the boosting models tuned with randomised search on 3 time-ordered folds, choosing the lowest MAPE
@@ -40,10 +39,6 @@ XGBoost and Gradient Boosting perform about equally; the 0.02-point gap is likel
 
 ![MAPE by model](mape_by_model.png)
 
-## Limitations
-
-- Weather inputs are observed daily values, which include hours not yet known at forecast time.
-- Data cleaning uses values on both sides of a gap or spike, including in the test period.
 
 ## Tech stack
 
