@@ -1,7 +1,7 @@
 # All-India Electricity Load Forecasting
 
-**Live demo:** https://YOUR-APP-NAME.onrender.com
-*(The free server sleeps when idle, so the first load can take about a minute.)*
+**Live demo:** https://electricity-load-forecasting-im7d.onrender.com
+
 
 ## Overview
 
